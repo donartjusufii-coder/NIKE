@@ -1,0 +1,110 @@
+/* FONTE & BAZA */
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #fcefe9;
+    font-family: "Fredoka", sans-serif;
+    padding: 40px;
+    color: #333;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+header h1 {
+    font-size: 3rem;
+    color: #ff6f61;
+}
+
+header p {
+    font-size: 1.1rem;
+    opacity: 0.8;
+}
+
+/* GRID */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+/* KARTAT */
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+    transition: transform .25s ease, box-shadow .25s ease;
+    cursor: pointer;
+    border: 3px solid transparent;
+}
+
+.card img {
+    width: 90%;
+    transform: rotate(-5deg);
+    transition: transform .3s ease;
+}
+
+/* Ngjyrat e kartave */
+.yellow { background: #fff7aa; }
+.blue   { background: #c7e8ff; }
+.green  { background: #d5ffce; }
+.pink   { background: #ffd2e9; }
+
+/* HOVER */
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.18);
+    border-color: #ffffff;
+}
+
+.card:hover img {
+    transform: rotate(0deg) scale(1.1);
+}
+
+.card h3 {
+    margin-top: 18px;
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #333;
+}
+
+/* TAGS */
+.tag {
+    margin-top: 10px;
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 15px;
+    font-size: 0.9rem;
+    color: white;
+    font-weight: 600;
+}
+.purple { background: #9b59b6; }
+.yellow { background: #f1c40f; }
+.pink   { background: #e84393; }
+.blue   { background: #2980b9; }
+
+/* RESPONSIVE */
+@media(max-width: 500.px) {
+    header h1 {
+        font-size: 2.2rem;
+    }
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #af0ccf;
+    color: white;
+    margin-top: 20px;
+}

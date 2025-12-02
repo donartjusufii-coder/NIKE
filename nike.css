@@ -63,22 +63,8 @@ nav a:hover {
 
 
 
-/* BUTTONS */
-.btn {
-    background: #e60023;
-    color: #fff;
-    padding: 10px 22px;
-    border: none;
-    border-radius: 30px;
-    cursor: pointer;
-    font-weight: 600;
-    transition: 0.3s;
-}
 
-.btn:hover {
-    transform: scale(1.06);
-    background: #b3001c;
-}
+
 
 .btn.large {
     padding: 14px 35px;
@@ -116,9 +102,7 @@ header {
     transition: 0.3s;
 }
 
-.nav-links a:hover {
-    color: #e60023;
-}
+
 
 /* ================================
    HERO SECTION
